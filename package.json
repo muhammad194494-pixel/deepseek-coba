@@ -1,0 +1,12 @@
+{
+  "name": "malcu-qwen-bot",
+  "version": "1.0.0",
+  "description": "Malcu x Qwen Autonomous Telegram Debate Bot",
+  "main": "malcu_qwen_bot.js",
+  "scripts": {
+    "start": "node malcu_qwen_bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
