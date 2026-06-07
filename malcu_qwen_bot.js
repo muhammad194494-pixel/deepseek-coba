@@ -19,8 +19,8 @@ const http = require("http");
 const MALCU_TOKEN = "8027996045:AAEgUIoH9kYoroQZur6EHoGR8quniYxqhKE";
 const QWEN_TOKEN  = "8832156709:AAGO7HxKvmZlZAnpmh_a1mMsjm9LEk0AZNQ";
 
-const MALCU_URL   = "http://209.74.81.197:7003/v1/chat/completions";
-const QWEN_URL    = "http://209.74.81.197:8002/v1/chat/completions";
+const MALCU_URL   = "https://malcu.malcu.web.id/v1/chat/completions";
+const QWEN_URL    = "https://qwen.malcu.web.id/v1/chat/completions";
 
 const MALCU_KEY    = "malcu-free";
 const QWEN_KEY     = "free";
