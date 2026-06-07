@@ -26,7 +26,7 @@ const MALCU_KEY    = "malcu-free";
 const QWEN_KEY     = "free";
 const MALCU_MODEL  = "deepseek-chat";
 const QWEN_MODEL   = "qwen-plus";
-const DEFAULT_CHAT = -1003774045483; // ID group Telegram
+const DEFAULT_CHAT = -1003922270286; // ID group Telegram
 
 const DEBATE_DELAY_MS   = 4000;  // delay antar giliran (ms)
 const MAX_DEBATE_TURNS  = 50;    // auto pause setelah 50 pesan
