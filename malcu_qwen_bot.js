@@ -31,7 +31,7 @@ const DEFAULT_CHAT = -1003922270286; // ID group Telegram
 const DEBATE_DELAY_MS   = 4000;  // delay antar giliran (ms)
 const MAX_DEBATE_TURNS  = 50;    // auto pause setelah 50 pesan
 const REPEAT_THRESHOLD  = 3;     // deteksi response sama N kali
-const REQUEST_TIMEOUT   = 40000; // timeout request ke proxy (ms)
+const REQUEST_TIMEOUT   = 190000; // timeout request ke proxy (ms)
 
 // ── State ─────────────────────────────────────────────────────────────────────
 let debateActive   = false;
